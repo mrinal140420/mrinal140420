@@ -61,7 +61,7 @@ focus:       AWS · Kubernetes (EKS) · Terraform · Prometheus/Grafana · Linux
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mrinal140420/AtlasASM"><b>AtlasASM — Attack Surface &amp; Perimeter Monitor</b></a><br/>
+      <a href="https://github.com/mrinal140420/AtlasASM"><b>AtlasASM — Attack Surface &amp; Perimeter Monitor</b></a> · <a href="https://atlasasm.vercel.app"><b>Live Demo</b></a><br/>
       <sub><code>FastAPI</code> · <code>React</code> · <code>Redis</code> · <code>WebSockets</code> · <code>Docker Compose</code></sub><br/><br/>
       Automated external asset discovery, port/TLS fingerprinting (<code>subfinder</code>, <code>httpx</code>, <code>nmap</code>, <code>crt.sh</code>), 27-rule risk scoring, snapshot diffing &amp; Telegram alerts.
     </td>
